@@ -16,6 +16,16 @@ Tan, Roberts & Zohren (2024), arXiv:2407.21791.
 - Benchmarks: Long only, TSMOM/TSMR, MACD/MACDMR, Heston et al. time-series and cross-sectional
   option momentum/reversal. Transaction costs via Eq. 13.
 
+## Results and their limits
+The results in this repo come from stand-in data, not real option quotes, so they are not a replication
+of the paper's numbers. See [RESULTS_standin.md](RESULTS_standin.md) for the tables.
+
+- **Modelled option prices.** Stock prices are real (Yahoo Finance), but straddles are priced with
+  Black-Scholes at a modelled implied vol. This creates artificial trends that the models can learn, so
+  Sharpe ratios above the paper's (e.g. LSTM 2.16 vs 1.33) say nothing about real option markets.
+- **Survivorship bias.** The universe is the current S&P 100 list applied to the whole 2005-2023 period,
+  not the index members at each date.
+
 ## Code
 | file | what |
 |---|---|
