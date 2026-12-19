@@ -1,0 +1,17 @@
+[
+  "nret_1",
+  "nret_5",
+  "nret_10",
+  "nret_15",
+  "nret_20",
+  "macd_2_8",
+  "macd_4_16",
+  "macd_8_32",
+  "omom_1",
+  "omom_3",
+  "omom_6",
+  "omom_12",
+  "lm_call",
+  "lm_put",
+  "dte"
+]
