@@ -16,8 +16,12 @@ Tan, Roberts & Zohren (2024), arXiv:2407.21791.
 - Benchmarks: Long only, TSMOM/TSMR, MACD/MACDMR, Heston et al. time-series and cross-sectional
   option momentum/reversal. Transaction costs via Eq. 13.
 
-## Results and their limits
-The results in this repo come from stand-in data, not real option quotes, so they are not a replication
+## Historical equity options backtest
+
+[Results, methods and dashboard](results/optionmetrics/README.md) for 35 U.S. stocks tested from January 2015 through August 2023. All four models lost money after estimated spreads. The LSTM returned +7.49% before spreads and −4.98% after them.
+
+## Stand-in results and their limits
+The original results below come from stand-in data, not real option quotes, so they are not a replication
 of the paper's numbers. See [RESULTS_standin.md](RESULTS_standin.md) for the tables.
 
 - **Modelled option prices.** Stock prices are real (Yahoo Finance), but straddles are priced with
