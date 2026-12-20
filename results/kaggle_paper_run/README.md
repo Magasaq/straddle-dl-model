@@ -7,9 +7,16 @@ The out-of-sample period is January 2015 through August 2023.
 
 The models use the paper's 15 features: five normalized-return windows, three
 MACD signals, four option-momentum windows, call/put log-moneyness, and days to
-expiry. The source files contain implied volatility and Greeks, but these were
-excluded because the paper explicitly excludes them. MACD normalization uses
-5-session price and 20-session signal standard deviations.
+expiry. The Kaggle source has implied-volatility and Greek columns, but the
+filtered monthly shards used here retain implied volatility only; gamma, theta,
+and vega are absent. The paper excludes implied volatility and Greeks, so none
+were included in the baseline inputs. MACD normalization uses 5-session price
+and 20-session signal standard deviations.
+
+Training is not gross-Sharpe-only: the Sharpe loss applies a fixed 50-bps
+turnover penalty. Evaluation instead charges the observed half bid-ask spread,
+so the training penalty is only an approximation and is not calibrated to the
+realized contract-level costs.
 
 | Model | Gross return | Half-cost return | Net return | Ending value from $10,000 |
 |---|---:|---:|---:|---:|
